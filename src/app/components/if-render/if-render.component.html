@@ -1,0 +1,11 @@
+<div class="class">
+  <div *ngIf="canShow">Estamos blavla</div>
+
+  <!-- aqui ele esta fazendo a verificacao--> <!-- ; else e o nome de uma condicao-->
+  <h2 *ngIf="name === 'Matheus'; else nameNotFound">O nome é Matheus</h2>
+
+  <ng-template #nameNotFound>
+    <h2>O nome não foi encontrado</h2>
+  </ng-template>
+</div>
+<!-- *ngIf => Condicional -->
